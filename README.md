@@ -7,3 +7,7 @@ Il gioco è in [Rayuk-creator/matematic](https://github.com/Rayuk-creator/matema
 <https://rayuk-creator.github.io/matematic/>.
 
 Non cancellare `.nojekyll`: senza quel file GitHub Pages nasconde la cartella `.well-known`.
+
+## Lettore PPTX
+
+Lettore gratuito di presentazioni PowerPoint (.pptx, .ppsx, .pptm), installabile e funzionante offline: https://rayuk-creator.github.io/lettore-pptx/

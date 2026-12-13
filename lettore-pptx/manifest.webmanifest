@@ -1,0 +1,44 @@
+{
+  "name": "Lettore PPTX",
+  "short_name": "Lettore PPTX",
+  "description": "Apri e mostra presentazioni PowerPoint (.pptx) sul tablet, gratis e senza internet.",
+  "id": "/lettore-pptx/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "it",
+  "background_color": "#f2f0eb",
+  "theme_color": "#c4401f",
+  "categories": ["productivity", "education"],
+  "icons": [
+    { "src": "icona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icona-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "share_target": {
+    "action": "./condividi",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "files": [{
+        "name": "file",
+        "accept": [
+          "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+          "application/vnd.ms-powerpoint.presentation.macroEnabled.12",
+          "application/octet-stream",
+          ".pptx", ".ppsx", ".pptm"
+        ]
+      }]
+    }
+  },
+  "file_handlers": [{
+    "action": "./",
+    "accept": {
+      "application/vnd.openxmlformats-officedocument.presentationml.presentation": [".pptx"],
+      "application/vnd.openxmlformats-officedocument.presentationml.slideshow": [".ppsx"],
+      "application/vnd.ms-powerpoint.presentation.macroEnabled.12": [".pptm"]
+    }
+  }]
+}
